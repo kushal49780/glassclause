@@ -45,16 +45,5 @@ Open `http://localhost:5173`. No `.env` file or API key is required.
 
 ---
 
-## Deploy `dist/` to Cloudflare Pages (Direct Upload)
-
-1. Build the static bundle:
-   ```bash
-   npm run build
-   ```
-2. Open **Cloudflare Dashboard → Workers & Pages → Create → Pages → Direct Upload (Drag & Drop)** and upload the `dist/` folder (or run `npx wrangler pages deploy dist`).
-3. Optional AI proxy setup: see [`README_FOR_KUSHAL.md`](./README_FOR_KUSHAL.md).
-
----
-
 ## Rule 08 — AI Tools Disclosure
 In compliance with hackathon Rule 08 transparency guidelines, **Antigravity** and **Gemini** were used during development to assist with code scaffolding, refactoring, documentation, and unit/stress test authoring. All PII masking, verification gates (G1–G3), RFC-8785 hashing, chain verification, clash resolution, and test assertions execute deterministically in local code (`src/lib/` and `tests/stress.test.js`).
