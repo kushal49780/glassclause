@@ -1,0 +1,28 @@
+{
+  "name": "glassclause",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GlassClause (by Team Code and Pitch) — Privacy-first freelance scope clarity, deterministic verification gates, A/B/C options, and auto-revising internal build roadmap.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "lucide-react": "^0.487.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.1"
+  }
+}
